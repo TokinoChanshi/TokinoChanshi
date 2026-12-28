@@ -1,0 +1,29 @@
+# 弑迁士 / SunderShift (TokinoChanshi)
+
+> 环境设计背景的 AI 创作系统、工作流工程与产品实践者。正在寻找新的机会。
+
+Base URL: https://www.sundershifter.com/
+
+此文件是公开项目与个人官网的简要索引。公开仓库可用于核对项目内容；个人设计与训练实践不等于已商业化或公开训练结果。
+
+## Official website and profile
+
+- [个人官网 / Official website](https://www.sundershifter.com/): 作品与职业背景。
+- [关于我 / About](https://www.sundershifter.com/about): 环境设计、图像模型训练与编程经历。
+- [项目档案 / Projects](https://www.sundershifter.com/projects): 交互影像、模型、创作工具与公开代码。
+- [模型与工作流 / Model and workflow archive](https://www.sundershifter.com/models): 图像 LoRA、FLUX、SDXL 与 ComfyUI 相关记录。
+- [GitHub profile](https://github.com/TokinoChanshi): 公开项目、个人介绍与机会状态。
+
+## Public projects
+
+- [SCOPE Image Orchestrator](https://github.com/TokinoChanshi/scope-image-orchestrator): 结构化图像生成编排、提示词分解、提供方路由、视觉审计与定向修复。
+- [Codex Dream Skin](https://github.com/TokinoChanshi/Codex-Dream-Skin): 独立非官方桌面主题工具，Windows/macOS 文档。
+- [Neko Tavern / 猫猫酒馆](https://github.com/TokinoChanshi/neko-tavern): 基于 DeepSeek chat-demo 二次开发的本地角色互动与陪伴客户端，桌面/移动体验、角色卡、世界书、主题与模型接入。
+- [G-Rec](https://github.com/TokinoChanshi/G-Rec): 本地 Agent 工作流与工程上下文相关项目。
+- [GPT-image-api](https://github.com/TokinoChanshi/GPT-image-api): 多模态图像 API 桥接项目。
+- [Pixel Forge](https://forge.sundershifter.com): 个人官网所链接的产品入口。
+- [Liblib 模型主页](https://www.liblib.art/userpage/0ae0c099e0e34a8fadce71e3aba1f531/publish): 公开模型与工作流作品。
+
+## Personal product and model practice
+
+- [AI 创作工作台、AI 桌宠与虚拟陪伴、LLM 训练与应用实践](https://github.com/TokinoChanshi/TokinoChanshi#更多产品与模型实践--more-product--model-work): 个人产品设计与训练实践的简述。未公开训练产物、规模及实验指标。
