@@ -15,6 +15,8 @@
 
 **正在寻找新的机会。**
 
+[AI 可读项目索引 / Agent-readable portfolio](./llms.txt)
+
 ---
 
 ## 中文 / Chinese
