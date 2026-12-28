@@ -26,4 +26,6 @@ Base URL: https://www.sundershifter.com/
 
 ## Personal product and model practice
 
-- [AI 创作工作台、AI 桌宠与虚拟陪伴、LLM 训练与应用实践](https://github.com/TokinoChanshi/TokinoChanshi/blob/main/README.md): 个人产品设计与训练实践的简述。未公开训练产物、规模及实验指标。
+- [AI 写作工作台](https://github.com/TokinoChanshi/TokinoChanshi/blob/main/README.md): 个人本地写作应用，章节生成、AI 审稿、作者确认、定向修稿与定稿后上下文更新，注重源稿保护和人工审批。
+- [Aether · AI 桌宠与虚拟陪伴](https://github.com/TokinoChanshi/TokinoChanshi/blob/main/README.md): 个人桌面应用实践，包括 Live2D、文字/语音互动、世界书与按需降级。
+- [LLM 训练与应用实践](https://github.com/TokinoChanshi/TokinoChanshi/blob/main/README.md): 个人训练实践简述，未公开训练产物、规模及实验指标。
