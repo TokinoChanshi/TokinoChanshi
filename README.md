@@ -89,13 +89,17 @@ Independent desktop theming project for Codex, with Windows and macOS documentat
 基于 DeepSeek chat-demo 二次开发的本地 AI 角色互动与陪伴客户端，涉及桌面与移动端体验、角色卡、世界书、多主题和模型接入。  
 Local AI character interaction and companion client based on DeepSeek chat-demo; desktop/mobile UX, character cards, lorebooks, themes and model integration.
 
-### AI 创作工作台 / AI Creative Workspace
-面向创作任务与 AI 工具使用的工作台方向，探索视觉创作、工作流组织和产品交互。公开作品入口：[Pixel Forge](https://forge.sundershifter.com) · [项目档案](https://www.sundershifter.com/projects)。  
-Product exploration around organizing creative workflows and AI tools in a workspace.
+### AI 写作工作台 / AI Writing Workspace
+个人开发的长篇写作工具：章节生成、AI 审稿、作者确认、定向修稿与定稿后知识库/角色状态更新；注重源稿保护、人工审批和可追溯的修订流程。具有本地应用和工作流验证记录，未公开完整源码。  
+Personal writing workspace with chapter generation, AI review, author approval, targeted revision and post-approval context updates; designed around source preservation and human-in-the-loop review.
 
-### AI 桌宠与虚拟陪伴 / Desktop Companion & Virtual Pet
-个人产品设计实践，围绕桌面陪伴、角色交互、个性化外观和日常使用场景进行探索。  
-Personal product-design exploration of desktop companions, character interaction and personalized experiences.
+### [Pixel Forge](https://forge.sundershifter.com)
+AI 创作工具产品入口，围绕视觉创作、工具化工作流与产品交互。相关公开作品见 [项目档案](https://www.sundershifter.com/projects)。  
+Creative tooling and workflow product entry; see the public portfolio for related work.
+
+### Aether · AI 桌宠与虚拟陪伴 / Desktop Companion & Virtual Pet
+个人桌面应用开发项目，探索 Live2D 角色呈现、文字与语音互动、世界书、按需语音识别及独立降级机制，注重桌面陪伴体验与轻量运行。未公开完整源码。  
+Personal desktop companion project exploring Live2D, text/voice interaction, lorebooks, on-demand speech recognition and graceful fallback.
 
 ### LLM 训练与应用实践 / LLM Training & Application
 个人 LLM 训练实践，关注模型训练与真实应用需求之间的适配；具体训练产物、实验指标和模型规模暂不公开。图像模型与工作流的公开记录见 [模型档案](https://www.sundershifter.com/models)。  
