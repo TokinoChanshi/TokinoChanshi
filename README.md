@@ -13,6 +13,8 @@
   <a href="https://www.liblib.art/userpage/0ae0c099e0e34a8fadce71e3aba1f531/publish"><kbd>Liblib Models</kbd></a>
 </p>
 
+**正在寻找新的机会。**
+
 ---
 
 ## 中文 / Chinese
