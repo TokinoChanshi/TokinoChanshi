@@ -6,6 +6,12 @@ Base URL: https://www.sundershifter.com/
 
 此文件是公开项目与个人官网的简要索引。公开仓库可用于核对项目内容；个人设计与训练实践不等于已商业化或公开训练结果。
 
+## Selected case studies / 案例与原始资料
+
+- [筑间 · AI 室内设计产品](https://www.sundershifter.com/projects/zhujian) · [English](https://www.sundershifter.com/en/projects/zhujian) — 用户需求、交互设计与验收。矢量选区示意与账户升级后的渲染记录分开展示。
+- [MOSS · 人像 LoRA 评测](https://www.sundershifter.com/models/moss-lora) · [English](https://www.sundershifter.com/en/models/moss-lora) — 三个场景，固定种子 42，底模对照 1000、1500、3000 步，共 12 张原图。不能据此推断其他随机种子的最佳步数。
+- [FLUX · 氛围感光影](https://www.liblib.art/modelinfo/039baf803140404288ea019a4a113b66) — 独立的 Liblib 光影模型，附参数和工作流。
+
 ## Official website and profile
 
 - [个人官网 / Official website](https://www.sundershifter.com/): 作品与职业背景。

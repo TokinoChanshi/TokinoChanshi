@@ -9,11 +9,33 @@
 <p align="center">
   <a href="https://www.sundershifter.com"><kbd>Website</kbd></a>
   <a href="https://forge.sundershifter.com"><kbd>Pixel Forge</kbd></a>
-  <a href="mailto:1256206460@qq.com"><kbd>1256206460@qq.com</kbd></a>
+  <a href="https://www.sundershifter.com/about#open-channel"><kbd>联系我 · Contact</kbd></a>
   <a href="https://www.liblib.art/userpage/0ae0c099e0e34a8fadce71e3aba1f531/publish"><kbd>Liblib Models</kbd></a>
 </p>
 
-**正在寻找新的机会。**
+## 弑迁士 · SunderShift
+
+**AI 产品设计与人像 LoRA 训练**　·　正在寻找新的机会。
+
+我关心图像生成里的一个问题。用户只想改一处时，怎样判断其他地方有没有被悄悄改变？
+
+### [筑间 · 只换一把椅子](https://www.sundershifter.com/projects/zhujian)
+
+我负责 AI 室内设计工具的产品需求、交互和验收。参考图决定换成什么，选区决定哪里可以改。试着切换坐垫的颜色，看看木扶手有没有跟着变。案例还记录了同一账号升级会员后能否保留方案、完成渲染。
+
+[选区演示与验收记录](https://www.sundershifter.com/projects/zhujian) · [AI product management case study](https://www.sundershifter.com/en/projects/zhujian)
+
+### [MOSS · 多练五百步，衣摆变了](https://www.sundershifter.com/models/moss-lora)
+
+1,000 步时，白衬衫扎进了裙腰。到 1,500 步，衣摆盖住了腰线。我把底模和三个 LoRA 检查点放在一起，分别判断脸部相似度、穿着和风格。三组场景各固定一条提示词，随机种子都是 42。
+
+[12 张训练原图与参数](https://www.sundershifter.com/models/moss-lora) · [Portrait LoRA checkpoint comparison](https://www.sundershifter.com/en/models/moss-lora)
+
+### [FLUX · 氛围感光影](https://www.liblib.art/modelinfo/039baf803140404288ea019a4a113b66)
+
+逆光人像里的亮部是怎样分开的？在[官网放大样片](https://www.sundershifter.com/models?view=print&sample=tokino-flux-realism)，再到 [Liblib 查看这件作品的生成参数与工作流](https://www.liblib.art/modelinfo/039baf803140404288ea019a4a113b66)。
+
+
 
 [AI 可读项目索引 / Agent-readable portfolio](./llms.txt)
 
@@ -150,7 +172,7 @@ ComfyUI · LoRA / Checkpoint Training · OpenAI-compatible APIs · Image Workflo
 
 - Website: https://www.sundershifter.com
 - Product: https://forge.sundershifter.com
-- Email: **1256206460@qq.com**
+- [联系我 / Contact](https://www.sundershifter.com/about#open-channel)
 - GitHub: https://github.com/TokinoChanshi
 - Liblib: https://www.liblib.art/userpage/0ae0c099e0e34a8fadce71e3aba1f531/publish
 
