@@ -77,6 +77,28 @@ Structured image generation orchestration: prompt decomposition, provider routin
 73+ delivered LoRA / Checkpoint models with 907K+ verified usage and downloads.  
 模型训练、审美微调与可复现工作流的真实平台数据沉淀。
 
+## 更多产品与模型实践 / More Product & Model Work
+
+### [Codex Dream Skin](https://github.com/TokinoChanshi/Codex-Dream-Skin)
+Codex 桌面客户端的个性化主题工具，面向真实桌面交互与可恢复的主题体验，提供 Windows / macOS 项目文档。非官方独立开源项目。  
+Independent desktop theming project for Codex, with Windows and macOS documentation.
+
+### [猫猫酒馆 · Neko Tavern](https://github.com/TokinoChanshi/neko-tavern)
+基于 DeepSeek chat-demo 二次开发的本地 AI 角色互动与陪伴客户端，涉及桌面与移动端体验、角色卡、世界书、多主题和模型接入。  
+Local AI character interaction and companion client based on DeepSeek chat-demo; desktop/mobile UX, character cards, lorebooks, themes and model integration.
+
+### AI 创作工作台 / AI Creative Workspace
+面向创作任务与 AI 工具使用的工作台方向，探索视觉创作、工作流组织和产品交互。公开作品入口：[Pixel Forge](https://forge.sundershifter.com) · [项目档案](https://www.sundershifter.com/projects)。  
+Product exploration around organizing creative workflows and AI tools in a workspace.
+
+### AI 桌宠与虚拟陪伴 / Desktop Companion & Virtual Pet
+个人产品设计实践，围绕桌面陪伴、角色交互、个性化外观和日常使用场景进行探索。  
+Personal product-design exploration of desktop companions, character interaction and personalized experiences.
+
+### LLM 训练与应用实践 / LLM Training & Application
+个人 LLM 训练实践，关注模型训练与真实应用需求之间的适配；具体训练产物、实验指标和模型规模暂不公开。图像模型与工作流的公开记录见 [模型档案](https://www.sundershifter.com/models)。  
+Personal LLM training and application practice; detailed runs, metrics and model sizes are not publicly documented here.
+
 ---
 
 ## Aesthetic × Systems × Product
